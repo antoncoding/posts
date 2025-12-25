@@ -1,3 +1,7 @@
 00_Inbox/*
 01_Private/*
 .DS_Store
+
+# hugo
+public/
+resources/

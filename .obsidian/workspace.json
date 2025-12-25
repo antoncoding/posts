@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02_Public_Content/content/2025/1003 The ETF-ification of DeFi.md",
+                "file": "02_Public_Content/content/posts/2025/1003 The ETF-ification of DeFi.md",
                 "mode": "source",
                 "source": false
               },
@@ -185,14 +185,15 @@
   },
   "active": "25cb17df9245d164",
   "lastOpenFiles": [
+    "02_Public_Content/content/posts",
     "01_Private/Twyne.md",
-    "02_Public_Content/content/2025/1003 The ETF-ification of DeFi.md",
+    "02_Public_Content/content/posts/2025/1003 The ETF-ification of DeFi.md",
     "02_Public_Content/content",
     "02_Public_Content/static",
     "00_Inbox/attachments",
     "02_Public_Content/Untitled.md",
-    "02_Public_Content/content/2024",
-    "02_Public_Content/content/2025",
+    "02_Public_Content/content/posts/2024",
+    "02_Public_Content/content/posts/2025",
     "02_Public_Content",
     "Welcome.md",
     "00_Inbox",
